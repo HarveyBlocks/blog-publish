@@ -1,0 +1,7 @@
+/.idea/**
+.vscode
+.htaccess
+php.ini
+/log/**
+/data/**
+/assets/**
